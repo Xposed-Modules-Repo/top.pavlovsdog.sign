@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="238" viewBox="0 0 560 238" role="img" aria-labelledby="title desc">
+<title id="title">卫星与 NMEA</title><desc id="desc">同步卫星状态与定位语句，让不同的位置线索相互对应。</desc>
+<style>text{font-family:Inter,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,monospace}</style>
+
+<rect x="1" y="1" width="558" height="236" rx="21" fill="#ffffff" stroke="#e2e8ef" stroke-width="2"/>
+<rect x="29" y="30" width="62" height="62" rx="19" fill="#fff1e5"/>
+<g transform="translate(39 38) scale(.76)" fill="none" stroke="#bd814e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 16 12 12m-17 0 13-13m0 24 11-11M9 11l7-7 9 9-7 7Zm24 24 7-7 9 9-7 7ZM10 35a12 12 0 0 1 12 12m-12-6a6 6 0 0 1 6 6"/></g>
+<text x="116" y="50" class="mono" font-size="11" fill="#91a0af" letter-spacing="2">SATELLITE</text>
+<text x="115" y="80" font-size="27" font-weight="650" fill="#253b50">卫星与 NMEA</text>
+<text x="507" y="52" class="mono" font-size="14" fill="#c0cbd5">02</text>
+<text x="31" y="147" font-size="21" fill="#6c7d8d">同步卫星状态与定位语句，</text>
+<text x="31" y="181" font-size="21" fill="#6c7d8d">让不同的位置线索相互对应。</text>
+<path d="M31 209H529" stroke="#eff2f6"/>
+
+</svg>
